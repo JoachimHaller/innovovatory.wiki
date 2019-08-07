@@ -3,7 +3,7 @@ the honeycomb structure is strong and should retain it's shape until decomposed 
 
 There are 4 or 5 types of compartments, each with a different purpose
 
-### type1: 
+## type1: 
 contains soil and various types of seeds relevant to the area where it is deployed. it has a perforated bottom and a top with a small hole
 
 type2: collect and retain water and at the same time it will provide the type1 compartments with water
