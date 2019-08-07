@@ -3,7 +3,7 @@ Turning plastic waste to thick carpets consisting of hexagonal tubes that have o
 1. soil and seed
 2. water
 3. house
-4. water
+4. hole
 5. possibly one with just a floor
 
 Plan is for these carpets to gather and hold moisture to allow the seeds in the soil to grow. Each compartment is a micro-climate and together they form the basis for bringing life back to barren land.
