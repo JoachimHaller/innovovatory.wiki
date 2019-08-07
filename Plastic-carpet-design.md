@@ -3,16 +3,20 @@ the honeycomb structure is strong and should retain it's shape until decomposed 
 
 There are 4 or 5 types of compartments, each with a different purpose
 
-### type1: 
+## type1: 
 contains soil and various types of seeds relevant to the area where it is deployed. it has a perforated bottom and a top with a small hole
 
-type2: collect and retain water and at the same time it will provide the type1 compartments with water
+## type2:
+collect and retain water and at the same time it will provide the type1 compartments with water
 
-type3: only has a top cover and acts as a house capturing ground moisture
+## type3:
+only has a top cover and acts as a house capturing ground moisture
 
-type4: is hollow and can capture bio-waste. It allow the surface underneath to breathe and allow rain water to reach the soil underneath the plastic carpet
+## type4:
+is hollow and can capture bio-waste. It allow the surface underneath to breathe and allow rain water to reach the soil underneath the plastic carpet
 
-type5: (optional) only has a bottom cover and acts as a basin
+## type5:
+(optional) only has a bottom cover and acts as a basin
 
 Soil and seeds should (probably) be added when the carpet is constructed. Challenge here is that the plastic need to be warm so it can be pressed in to shape. When plastic is heated it will emit toxic fumes so maybe the build process and the seeding process have to be separated.
 
