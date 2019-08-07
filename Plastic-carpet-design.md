@@ -24,3 +24,4 @@ several things have to be calculated;
 How to prevent the carpet from taking to the horizon if there is a strong wind or a storm?
 
 Some sort of biologist would be of great use here 
+![3d honeycomb](https://upload.wikimedia.org/wikipedia/commons/8/88/Truncated_triangular_prismatic_honeycomb.png)
