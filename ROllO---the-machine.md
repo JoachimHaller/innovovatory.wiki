@@ -7,4 +7,6 @@ As the carpet is laid out it is possible to add soil and seeds.
 
 Optionally: covering the bio-prepared carpet with thin semi-permeable plastic layer will prevent birds from having a free lunch and also conserve moisture and allow for rapid growth. This thin layer of plastics however pose a problem during windy conditions as well as after initial growth when the sprouts need open air.
 
+It would be really cool to build a small test
+
 ![Example of roller machine with top feeder](https://live.staticflickr.com/8575/16482259719_59fcdb2d7f_b.jpg)
